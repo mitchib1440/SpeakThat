@@ -67,7 +67,7 @@
     </string-array>
     <!-- Behavior Settings Dialogs -->
     <string name="notification_behavior_dialog_title">Optionen Benachrichtigungsverhalten</string>
-    <string name="notification_behavior_dialog_message">Wähle aus, wie SpeakThat mit mehrfacher Benachrichtigung umgehen soll: <b>Unterbrechen</b> - Unterbricht das Vorlesen einer Benachrichtigung, um eine neuere Benachrichtigung sofort vorzulesen. Für dringliche Benachrichtigungen geeignet. <b>Warteschlange</b> - Liest die laufende Benachrichtigung komplett vor und liest erst dann die Neueren der Reihe nach vor. Nichts wird verpasst. <b>⏭Überspringen</b> - Wird eine Benachrichtigung vorgelesen werden neu eintreffende Benachrichtigungen solange ignoriert. Einfach, aber Du könntest wichtige Infos verpassen. <b>Smart (Empfohlen)</b> - Priorisierte Apps dürfen sofort unterbrechen, andere nutzen den Modus Warteschlange. Perfektes Gleichgewicht von Dringlichkeit und Vollständigkeit. Der Smart-Modus erlaubt es Ihnen, selber Apps auszuwählen, die derart wichtig sind, dass sie unterbrechen dürfen (z.B. Anrufe, Textnachrichten) während andere Apps warten müssen.</string>
+    <string name="notification_behavior_dialog_message">Wähle aus, wie SpeakThat mit mehreren Benachrichtigungen umgehen soll: <b>Unterbrechen</b> - Unterbricht das Vorlesen einer Benachrichtigung, um die neuere Benachrichtigung sofort vorzulesen. Für dringliche Benachrichtigungen geeignet. <b>Warteschlange</b> - Liest die laufende Benachrichtigung komplett vor und liest erst dann die Neueren der Reihe nach vor. Nichts wird verpasst. <b>⏭Überspringen</b> - Wird eine Benachrichtigung vorgelesen, werden neu eintreffende Benachrichtigungen ignoriert. Einfach, aber Du könntest wichtige Infos verpassen. <b>Smart (Empfohlen)</b> - Priorisierte Apps dürfen sofort unterbrechen, andere nutzen den Modus Warteschlange. Perfektes Gleichgewicht von Dringlichkeit und Vollständigkeit. Der Smart-Modus erlaubt es Dir, Apps auszuwählen, die so wichtig sind, dass sie unterbrechen dürfen (z.B. Anrufe, Textnachrichten) während andere Apps warten müssen.</string>
     <string name="custom_app_names_title">Benutzerdefinierte App-Namen</string>
     <string name="custom_app_names_description">Passe an, wie App-Namen in Benachrichtigungen ausgesprochen werden sollen</string>
     <string name="add_custom_app_name">App-Name hinzufügen</string>
@@ -109,7 +109,7 @@
     <string name="version_format">Version %s</string>
     <string name="version_format_with_variant" formatted="false">Version %1$s (%2$s)</string>
     <!-- Store Update Dialog -->
-    <string name="store_update_dialog_title">Updates via App Store</string>
+    <string name="store_update_dialog_title">Updates mittels App Store</string>
     <string name="store_update_dialog_message">Diese Version von SpeakThat! erhält Updates über Ihren App Store (F-Droid, Google Play Store, etc.).</string>
     <string name="store_update_dialog_info">• Updates werden automatisch von Ihrem App Store verarbeitet\n• Du erhältst Benachrichtigungen, wenn Updates verfügbar sind\n• Kein manueller Download oder Installation erforderlich</string>
     <string name="store_update_dialog_help_title">Benötigst Du die Auto-Update-Version?</string>
@@ -130,7 +130,7 @@
     <string name="tts_app_intro">Willkommen bei SpeakThat!</string>
     <string name="tts_description">SpeakThat ist ein Android-Benachrichtigungsvorleser, der Deine Benachrichtigungen mittels Text-zu-Sprache vorliest. Perfekt zur freihändigen Bedienung, Barrierefreiheit und um informiert zu bleiben, während Du andere Dinge tust.</string>
     <string name="tts_features_intro">Zu den wichtigsten Funktionen gehören:</string>
-    <string name="tts_features">Lesen von Benachrichtigungen in Echtzeit, anpassbare Spracheinstellungen, intelligente Benachrichtigungsfilterung, app-spezifische Steuerelemente, medienbewusstes Verhalten, Nachverfolgung des Benachrichtigungsverlaufs, „Schütteln zum Stoppen“ und „Winken zum Stoppen“, benutzerdefinierte Sprachformatierung, Unterstützung für Dunkel- und Hellmodus, bedingte Regeln für erweiterte Logik und Zeitpläne sowie vollständig werbefreie Offline-Funktionalität.</string>
+    <string name="tts_features">Benachrichtigungen in Echtzeit vorlesen, anpassbare Spracheinstellungen, intelligentes Filtern von Benachrichtigungen, App-individuelle Steuerelemente, Beachten abgespielter Medien, Nachverfolgung des Benachrichtigungsverlaufs, „Schütteln zum Stoppen“ und „Winken zum Stoppen“, benutzerdefinierte Sprachformatierung, bedingte Regeln für feinere Anpassungen und Zeitpläne sowie eine vollständig werbefreie Offline-Funktionalität.</string>
     <string name="tts_developer">Entwickelt mit Liebe von Mitchi, einem Solo-Entwickler aus Großbritannien mit über 12 Jahren Erfahrung beim täglichen Testen und Verwenden von Benachrichtigungsvorlesern. SpeakThat wurde von Touchless Notifications inspiriert, ursprünglich entwickelt von DYNA Logix, und zielt darauf ab, das Erbe anpassbarer Benachrichtigungsvorleser fortzuführen. Dieses Projekt wurde durch KI-gestützte Programmierung beschleunigt.</string>
     <string name="tts_license">SpeakThat ist freie und quelloffene Software, veröffentlicht unter der GNU GPL v3.0, einer Copyleft‑Lizenz, die sicherstellt, dass veränderte und weiterverbreitete Versionen frei bleiben und korrekt lizensiert werden. Diese Lizenz erlaubt es Dir, SpeakThat herunterzuladen, zu verändern und weiterzuverbreiten, vorausgesetzt, dass alle weiterverbreiteten oder veränderten Versionen unter derselben Lizenz verbleiben und die ursprünglichen Copyright‑Hinweise beibehalten werden. Den vollständigen Lizenztext und den Quellcode kannst Du auf GitHub einsehen. Beiträge und Feedback sind willkommen! SpeakThat ist das von 2025 bis 2026 urheberrechtlich geschützte Werk von Mitchell Bell. SPEAKTHAT ist eine eingetragene Marke von Mitchell Bell</string>
     <string name="tts_thank_you">Vielen Dank, dass Du SpeakThat benutzt!</string>
@@ -190,7 +190,7 @@
     <string name="tts_template_new_update_from">Neues Update von {app}: {content}</string>
     <string name="tts_template_notification_from">Benachrichtigung von {app}: {content}</string>
     <string name="tts_template_says">{app} sagt: {content}</string>
-    <string name="tts_template_private_notification">Du hast eine private Benachrichtigung von {app}</string>
+    <string name="tts_template_private_notification">Du hast eine Nachricht von {app} erhalten</string>
     <!--
 
          TTS Context Templates - Complete sentences for different app contexts
@@ -200,7 +200,7 @@
     <string name="tts_about_intro">Willkommen bei SpeakThat!</string>
     <string name="tts_about_description">SpeakThat ist ein Android-Benachrichtigungsleser, der deine Benachrichtigungen mit Text-zu-Sprache vorliest. Perfekt für freihändige Bedienung, Barrierefreiheit und um informiert zu bleiben, während du mehrere Dinge gleichzeitig tust.</string>
     <string name="tts_about_features_intro">Hauptfunktionen sind:</string>
-    <string name="tts_about_features">Benachrichtigung in Echtzeit vorlesen, anpassbare Spracheinstellungen, Intelligente Benachrichtigungsfilter, App-spezifische Einstellungen, berücksichtigung von Medienwiedergabe, Benachrichtigungsverlauf, Schütteln oder Winken zum Stoppen, benutzerdefinierte Spracheinstellungen, Dunkelmodus, definiere Regeln für fortgeschrittene Logik und Zeitpläne, komplett werbefrei und funktioniert Offline.</string>
+    <string name="tts_about_features">Benachrichtigung in Echtzeit vorlesen, anpassbare Spracheinstellungen, Intelligente Benachrichtigungsfilter, App-spezifische Einstellungen, Berücksichtigung von Medienwiedergabe, Benachrichtigungsverlauf, Schütteln oder Winken zum Stoppen, benutzerdefinierte Spracheinstellungen, definiere Regeln für feinere Anpassungen und Zeitpläne, komplett werbefrei und funktioniert Offline.</string>
     <string name="tts_about_developer">Entwickelt mit Liebe von Mitchi, einem Solo-Entwickler aus Großbritannien mit über 12 Jahren Erfahrung beim täglichen Testen und Verwenden von Benachrichtigungslesern. SpeakThat wurde von Touchless Notifications inspiriert, ursprünglich entwickelt von DYNA Logix, und zielt darauf ab, das Erbe anpassbarer Benachrichtigungsleser fortzuführen. Dieses Projekt wurde durch KI-gestützte Programmierung beschleunigt.</string>
     <string name="tts_about_license">SpeakThat ist freie und quelloffene Software, veröffentlicht unter der GNU GPL v3.0, einer Copyleft‑Lizenz, die sicherstellt, dass veränderte und weiterverbreitete Versionen frei bleiben und korrekt lizensiert werden. Diese Lizenz erlaubt es Dir, SpeakThat herunterzuladen, zu verändern und weiterzuverbreiten, vorausgesetzt, dass alle weiterverbreiteten oder veränderten Versionen unter derselben Lizenz verbleiben und die ursprünglichen Copyright‑Hinweise beibehalten werden. Den vollständigen Lizenztext und den Quellcode kannst Du auf GitHub einsehen. Beiträge und Feedback sind willkommen! SpeakThat ist das von 2025 bis 2026 urheberrechtlich geschützte Werk von Mitchell Bell. SPEAKTHAT ist eine eingetragene Marke von Mitchell Bell</string>
     <string name="tts_about_thank_you">Vielen Dank für die Nutzung von SpeakThat!</string>
@@ -741,8 +741,8 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="voice_stream_volume">Stream Lautstärke</string>
     <string name="voice_stream_volume_description">Steuert die Lautstärke für den ausgewählten Audio-Stream. Dies beeinflusst die Lautstärke des Geräts für diesen Stream-Typ.</string>
     <string name="voice_content_type">Inhaltstyp</string>
-    <string name="voice_content_type_description">Gibt dem System an, um welche Art von Audio es sich handelt. Sprache wird für Benachrichtigungen empfohlen.</string>
-    <string name="voice_audio_recommendation">Empfohlen: Benachrichtigung + Sprache</string>
+    <string name="voice_content_type_description">Gibt dem System an, um welche Art von Audio es sich handelt. Musik wird für Benachrichtigungen empfohlen.</string>
+    <string name="voice_audio_recommendation">Empfohlen: Medien + Musik</string>
     <string name="voice_speakerphone_option">Lautsprecher für Sprachanruf verwenden</string>
     <string name="voice_speakerphone_description">Für höhere Lautstärke: Sprachanruf-Audio anstatt auf Ohrhörern auf Lautsprecher umlenken</string>
     <string name="voice_preview_actions">Vorschau &amp; Aktionen</string>
@@ -845,7 +845,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="onboarding_mute_button">Stumm</string>
     <!-- Language and Theme Onboarding -->
     <string name="onboarding_language_theme_title">Sprache</string>
-    <string name="onboarding_language_theme_description">Wähle aus, welche Sprache verwendet werden soll.</string>
+    <string name="onboarding_language_theme_description">Wähle aus, welche Sprache SpeakThat verwenden soll.</string>
     <string name="onboarding_language_section_title">Sprache</string>
     <string name="onboarding_language_help_title">Ist Deine Sprache nicht aufgeführt?</string>
     <string name="onboarding_language_help_description">Ich arbeite so hart wie möglich daran, weitere Sprachen zu unterstützen. Bitte trage mit eigenen Übersetzungen auf Weblate bei, wenn möglich!</string>
@@ -990,11 +990,11 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="item_rule_name">Regelname</string>
     <string name="item_rule_summary">Regelübersicht</string>
     <string name="item_rule_example">Wenn der Bildschirm eingeschaltet ist, werden Ruhezeiten die Benachrichtigungen überspringen</string>
-    <string name="item_notification_app_name">App Name</string>
+    <string name="item_notification_app_name">App-Name</string>
     <string name="item_notification_time">12:34:56</string>
     <string name="item_notification_content">Benachrichtigungsinhalt hier...</string>
     <string name="item_notification_filter">Ähnliches filtern</string>
-    <string name="item_cooldown_app_name">App Name</string>
+    <string name="item_cooldown_app_name">App-Name</string>
     <string name="item_cooldown_package">com.example.app</string>
     <string name="item_cooldown_no_cooldown">Keine Abklingzeit</string>
     <string name="item_cooldown_delete">🗑️</string>
@@ -1004,7 +1004,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="item_priority_app_name">Name priorisierte App</string>
     <string name="item_action_control">SpeakThat Steuerung</string>
     <string name="item_action_disable">Benachrichtigung überspringen</string>
-    <string name="item_app_filter_name">App Name</string>
+    <string name="item_app_filter_name">App-Name</string>
     <string name="item_app_filter_package">Paketname</string>
     <string name="item_exception_name">Ausnahme Name</string>
     <string name="item_exception_summary">Ausnahme-Übersicht</string>
@@ -1012,7 +1012,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="item_trigger_summary">Bedingungen Übersicht</string>
     <string name="item_template_name">Vorlagen-Name</string>
     <string name="item_onboarding_rule_template_name">Regelvorlage</string>
-    <string name="item_custom_app_name_label">App Name</string>
+    <string name="item_custom_app_name_label">App-Name</string>
     <string name="item_custom_app_package">com.example.package</string>
     <string name="item_onboarding_page_title">Seitentitel</string>
     <string name="item_onboarding_page_subtitle">Seitenuntertitel</string>
@@ -1024,7 +1024,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <!-- Builder Items -->
     <string name="item_condition_builder_name">Bedingungsbezeichnung</string>
     <string name="item_condition_builder_summary">Bedingungsübersicht</string>
-    <string name="item_app_selector_name">App Name</string>
+    <string name="item_app_selector_name">App-Name</string>
     <string name="item_app_selector_package">com.example.app</string>
     <string name="item_action_builder_name">Name der Aktion</string>
     <string name="item_action_builder_summary">Aktionsübersicht</string>
@@ -1274,7 +1274,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="review_reminder_rate_now">Jetzt bewerten</string>
     <string name="review_reminder_later">Vielleicht später</string>
     <string name="review_reminder_never">Nicht erneut fragen</string>
-    <string name="tts_engine_label">TTS Engine</string>
+    <string name="tts_engine_label">TTS-Engine</string>
     <string name="tts_engine_system_default">Systemstandard</string>
     <string name="tts_engine_restart_required">SpeakThat muss neu gestartet werden, um die neue TTS-Engine anzuwenden. Jetzt neu starten?</string>
     <string name="tts_engine_restart_confirm">Neustarten</string>
@@ -1282,7 +1282,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="tts_engine_failure_title">TTS-Engine nicht verfügbar</string>
     <string name="tts_engine_failure_message">SpeakThat konnte die von Ihnen ausgewählte TTS-Engine nicht verwenden. Möglicherweise wurde sie deinstalliert. Es wird nun die Standard-Engine des Systems verwendet.</string>
     <string name="open_system_tts_settings">TTS Systemeinstellungen öffnen</string>
-    <string name="tts_engine_info_title">TTS Engine Information</string>
+    <string name="tts_engine_info_title">TTS-Engine Information</string>
     <string name="dialog_title_content_cap">Inhaltsbegrenzung</string>
     <string name="behavior_ducking_enhanced_warning">Die Funktion „Lautsärkeminimierung“ funktioniert je nach Gerät und Android-Version unterschiedlich. Bei einigen Geräten werden bestimmte Apps oder Audiostreams evtl nicht korrekt leiser gestellt.</string>
     <string name="behavior_ducking_device_tip">Wenn die Lautstärkeverringerung nicht richtig funktioniert: Probiere verschiedene Audiostreams in den Spracheinstellungen aus („Sprachanruf“ oder „Benachrichtigung“ funktionieren oft am besten). Vermeide den Stream „Medien“, da dieser möglicherweise sowohl Deine Sprachausgabe als auch Deine Musik lauter macht.</string>
@@ -1366,7 +1366,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="diagnostics_tts_language">TTS-Sprache</string>
     <string name="diagnostics_output_stream">Ausgabe-Stream</string>
     <string name="diagnostics_should_read">Sollte Benachrichtigungen vorlesen</string>
-    <string name="diagnostics_tts_engine">TTS Engine</string>
+    <string name="diagnostics_tts_engine">TTS-Engine</string>
     <string name="diagnostics_status_ok">OK</string>
     <string name="diagnostics_status_err">FEHLER</string>
     <string name="diagnostics_status_dash">-</string>
@@ -1709,7 +1709,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="summary_quick_strings_source_hint">Optional: Ein zusätzlicher Eintrag („Extra“) kann verwendet werden, um Automatisierungen in Debug-Protokollen zu identifizieren. Lege den Parameternamen auf „source“ und den Wert auf einen von Dir gewählten Identifier fest (z. B. „start-summary-when-charging“), damit Du erkennen kannst, welches Profil die Zusammenfassung ausgelöst hat.</string>
     <string name="settings_compatibility_title">Einstellungen Kompatibilität</string>
     <string name="settings_compatibility_description">Behebung häufiger gerätebezogener Probleme</string>
-    <string name="compatibility_section_audio_routing">Android Audio Routing</string>
+    <string name="compatibility_section_audio_routing">Android Audio-Routing</string>
     <string name="compatibility_section_ducking">Kompatibilität Lautsärkeminimierung</string>
     <string name="compatibility_section_duplication">Wiederholung Behelfslösung</string>
     <string name="section_honor_system_modes">Beachte Tonmodus</string>
@@ -1845,14 +1845,14 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="onboarding_filter_words_subheading">Optionale Feinabstimmung Deiner Filterung durch die Vorgabe bestimmter Wörter und Sätze.</string>
     <string name="onboarding_filter_words_icon_description">Filter Symbol</string>
     <string name="onboarding_filter_words_card_title">Filter mittels festgelegter Worte (optional)</string>
-    <string name="onboarding_filter_words_card_description">Du kannst Deinem Filter Worte hinzufügen, indem Du eine Liste von Wörtern angibst, die entweder vorgelesen oder nicht vorgelesen werden sollen wenn sie in Benachrichtigungen auftauchen.</string>
+    <string name="onboarding_filter_words_card_description">Du kannst Deinem Filter Worte hinzufügen, indem Du eine Liste von Worten angibst, die SpeakThat entweder vorlesen oder nicht vorlesen soll wenn sie in einer Benachrichtigung auftauchen.</string>
     <string name="onboarding_filter_words_option_blacklist_title">Alles vorlesen außer ausgewählte</string>
     <string name="onboarding_filter_words_option_blacklist_description">Benachrichtigungen jeder App vorlesen außer den von mir ausgewählten</string>
     <string name="onboarding_filter_words_option_whitelist_title">Nur ausgewählte vorlesen</string>
     <string name="onboarding_filter_words_option_whitelist_description">Nur Benachrichtigungen ausgewählter Apps vorlesen</string>
     <string name="onboarding_filter_words_input_hint">Gib ein Wort ein…</string>
     <string name="onboarding_filter_words_add_button">Wort hinzufügen</string>
-    <string name="tts_onboarding_filter_words">Nach Worten filtern. Optionale Feinabstimmung Deiner Filter durch die Vorgabe bestimmter Wörter und Sätze. Du kannst Deinem Filter Worte hinzufügen, indem Du eine Liste von Wörtern angibst, die entweder vorgelesen oder nicht vorgelesen werden sollen wenn sie in Benachrichtigungen auftauchen.</string>
+    <string name="tts_onboarding_filter_words">Nach Worten filtern. Optionale Feinabstimmung Deiner Filter durch die Vorgabe bestimmter Wörter und Sätze. Du kannst Deinem Filter Worte hinzufügen, indem Du eine Liste von Wörtern angibst, die SpeakThat entweder vorlesen oder nicht vorlesen soll wenn sie in Benachrichtigungen auftauchen.</string>
     <string name="onboarding_all_set_title">Alles eingestellt!</string>
     <string name="onboarding_all_set_icon_description">Feier Symbol</string>
     <string name="onboarding_all_set_card_title">Puh, alles fertig!</string>
@@ -1895,7 +1895,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="filter_sort_za">Sortiere Z-A</string>
     <string name="hint_word_to_list">Wort oder Satz zum hinzufügen</string>
     <string name="dev_enable_legacy_ducking">Aktiviere ältere Lautstärkeminimierung/Pausieren Hacks</string>
-    <string name="dev_enable_legacy_ducking_description">Erzwinge die experimentellen Lautstärkeminimierungsmethoden (die direkte Medienwiedergaben pausiert und die manuelle STREAM_MUSIC Lautstärke wird geändert). Hilft bei wiederspenstigeren Apps wie z.B. PowerAmp. Kann aber Klingeltoneinstellungen behindern oder Apps verstummen lassen, wenn SpeakThis mal abstürzen sollte.</string>
+    <string name="dev_enable_legacy_ducking_description">Erzwinge die experimentellen Lautstärkeminimierungsmethoden (die direkte Medienwiedergaben pausiert und die manuelle STREAM_MUSIC Lautstärke wird geändert). Hilft bei wiederspenstigeren Apps wie z.B. PowerAmp. Kann aber Klingeltoneinstellungen behindern oder Apps verstummen lassen, wenn SpeakThat mal abstürzen sollte.</string>
     <string name="notification_while_reading_enabled">Benachrichtigungen beim Vorlesen aktiviert</string>
     <string name="notification_permission_required">Berechtigung Benachrichtigungen erforderlich</string>
     <string name="permissions_required_title">Berechtigungen erforderlich</string>
@@ -2105,7 +2105,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="loading_line_37">Nutze unnötige Spannung…</string>
     <string name="loading_line_38">Updates werden installiert... war nur Spaß…</string>
     <string name="loading_line_39">Frage meinen Vorgesetzten…</string>
-    <string name="loading_line_40">Hold my beer…</string>
+    <string name="loading_line_40">Halte kurz mein Bier…</string>
     <string name="loading_line_41">Wir erwarten Großes…</string>
     <string name="loading_line_42">Streichel kurz den Hund…</string>
     <string name="loading_line_43">Bekämpfe ein paar Schurken…</string>
@@ -2115,7 +2115,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="loading_line_47">Frage kurz meine Frau…</string>
     <string name="loading_line_48">SO... VIELE... DATEN…</string>
     <string name="loading_line_49">Das Getriebe ratert…</string>
-    <string name="loading_line_50">This is fine… Everything is fine…</string>
+    <string name="loading_line_50">This is fine… Alles ist gut…</string>
     <string name="support_request">Support anfragen</string>
     <string name="support_intro_title">SpeakThat ist nicht fehlerfrei!</string>
     <string name="support_intro_message">SpeakThat läuft auf vielen verschiedenen Android-Systemen und versucht, so kompatibel wie möglich zu sein. Aber mit einem so fragmentiertem Betriebssystem wie Android, können Probleme von Zeit zu Zeit auftreten.</string>
@@ -2160,7 +2160,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="support_send_via_email">Via E-Mail versenden</string>
     <string name="support_email_subject_feature">SpeakThat! Funktionsanfrage</string>
     <string name="support_email_subject_bug">SpeakThat! Fehlerbericht</string>
-    <string name="support_email_subject_question">SpeakThat! Support</string>
+    <string name="support_email_subject_question">SpeakThat! Unterstützung</string>
     <string name="summary_overlay_dismiss">Zusammenfassung löschen</string>
     <string name="summary_overlay_image">Benachrichtigungsvorschau anzeigen</string>
     <string name="summary_overlay_sender_fallback">Nichts zu sehen hier</string>
@@ -2205,7 +2205,7 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="behavior_disable_speakthat_auto_desc">Native Benachrichtigungen von Android Auto bevorzugen, wenn verbunden</string>
     <string name="behavior_disable_sco_auto">Bluetooth-SCO ausschalten</string>
     <string name="behavior_disable_sco_auto_desc">Verhindert, dass SpeakThat eine Anrufverbindung anfordert, wenn Android Auto läuft</string>
-    <string name="speech_engine_disclaimer">Hauptsächlich wurde SpeakThat entworfen, die Android Standard-TTS-Engine zu benutzen. Alle Funktionen werden mit der \"Speech Recognition &amp; Synthesis\" von Google getestet, die die meisten Geräte verwenden. Drittanbieter von TTS-Engines werden unterstützt, können aber zu einigen Funktionen inkompatibel sein.</string>
+    <string name="speech_engine_disclaimer">Hauptsächlich wurde SpeakThat entworfen, die Android Standard-TTS-Engine zu benutzen. Alle Funktionen werden mit der \"Speech Recognition &amp; Synthesis\" von Google getestet, welche die meisten Handys nutzen. Drittanbieter von TTS-Engines werden unterstützt, können aber zu einigen Funktionen inkompatibel sein.</string>
     <string name="filter_emoji_removal_exeption_hint">reagiert</string>
     <string name="speech_placeholder_subtext_label">{subtext}</string>
     <string name="speech_placeholder_subtext_desc">Untertextzeile (im Posteingangsstil unter dem Titel dargestellt; leer, wenn von der App verworfen)</string>
@@ -2247,16 +2247,39 @@ Block = komplett überspringen, Privat = privat ankündigen
     <string name="activity_pause_options_until_next_hour">Bis zur nächsten Stunde</string>
     <string name="activity_pause_options_for_one_hour">Für eine Stunde</string>
     <string name="activity_pause_options_indefinitely">Bis wieder eingeschaltet</string>
-    <string name="activity_pause_options_title">SpeakThat! pausieren</string>
+    <string name="activity_pause_options_title">Pausiere SpeakThat!</string>
     <string name="activity_pause_options_description">Dauer:</string>
     <string name="summary_settings_visual_mode_title">Visueller Modus</string>
     <string name="summary_settings_visual_mode_subtitle">Übersichtskarten auf dem Bildschirm anzeigen</string>
     <string name="summary_settings_audio_only_subtitle">Nur-Audio-Modus aktiviert. Keine Overlay-Berechtigung erforderlich.</string>
-    <string name="tidy_speech_separate_digits_threshold_title">Mindestanzahl an Ziffern</string>
-    <string name="tidy_speech_separate_digits_title">Ziffern trennen</string>
+    <string name="tidy_speech_separate_digits_threshold_title">Mindestanzahl Zahlen</string>
+    <string name="tidy_speech_separate_digits_title">Trenne Zahlen</string>
     <string name="tidy_speech_separate_digits_separator_title">Trennzeichen</string>
     <string name="separator_space">Raum</string>
     <string name="separator_comma">Komma</string>
     <string name="tidy_speech_separate_digits_description">Trenne lange Zahlen, damit die Sprachausgabe sie nicht als einen einzelnen großen Wert vorliest</string>
     <string name="separator_period">Punkt</string>
+    <string name="location_disclosure_title">Standort Zugriff</string>
+    <string name="location_disclosure_message">SpeakThat sammelt Standortdaten, um erkennenbzu können, mit welchem WLAN-Netzwerk das Gerät verbunden ist. Android behandelt WLAN-Netzwerknamen als Standortdaten, daher benötigt SpeakThat die Standortberechtigung, um diese zu lesen.\n\nDamit Ihre WLAN-basierten Regeln automatisch funktionieren können, wird der Zugriff im Hintergrund, auch wenn die App geschlossen oder nicht in Gebrauch ist, benötigt.\n\nDiese Daten werden nur verwendet, um die WLAN-bedingten Regeln zu überprüfen.Sie werden auf Deinem Gerät verarbeitet und niemals weitergegeben, verkauft oder übertragen. SpeakThat verfolgt weder Deine Bewegungen noch speichert es einen Standortverlauf.\n\nNachdem Du auf Weiter getippt hast, wirst Du von Android aufgefordert, den Standortzugriff zu erlauben.</string>
+    <string name="behavior_smart_message_extraction_label">Intelligente Benachrichtigungsextraktion</string>
+    <string name="behavior_smart_message_extraction_desc">Verhindert dass die gesamte Konversation vorgelesen wird, wenn eine Gruppenbenachrichtigung eintrifft.</string>
+    <string name="general_hide_filtered_notifications">Verstecke rausgefilterte Benachrichtigungen</string>
+    <string name="general_hide_filtered_notifications_description">Zeige nur von SpeakThat vorgelesen Benachrichtigungen und Verstecke übersprungene</string>
+    <string name="behavior_swipe_to_stop_title">Streiche zum stoppen</string>
+    <string name="behavior_swipe_to_stop_description">Bricht das Vorlesen vorzeitig ab, wenn die Benachrichtigung verworfen wird. Dies kann auch verwendet werden, um das Vorlesen von einer Smartwatch diskret zu stoppen.</string>
+    <string name="behavior_swipe_to_stop_watch_exception_title">Weiter vorlesen, wenn via SmartWatch geschlossen</string>
+    <string name="behavior_swipe_to_stop_watch_exception_description">Ermöglicht es, die Benachrichtigung vom Smartwatch-Screen zu entfernen, ohne die Audioausgabe des Telefons zu unterbrechen.</string>
+    <string name="behavior_swipe_to_stop_auto_cancel_title">Unterbrechen wenn die App die Ausgabe der Benachrichtigung automatisch unterbricht</string>
+    <string name="behavior_swipe_to_stop_auto_cancel_description">SpeakThat verstummen lassen, wenn die App, welche die Benachrichtigung gesendet hat, die Nachricht entfernt (z.B. Hintergrundsynchronisation oder automatisierte Systeme).</string>
+    <string name="action_override_audio_stream_title">Überschreibe Audio Stream</string>
+    <string name="action_override_separate_digits_title">Zahlen zusammen lassen</string>
+    <string name="action_override_separate_digits_description">Große Zahlen für diese Nachricht nicht trennen</string>
+    <string name="rule_error_invalid_audio_stream">Falsche Audiostream Auswahl</string>
+    <string name="rule_audio_stream_volume_note">Info: Dies wird den aktuellen Stream mit den Lautstärketasten verknüpfen.</string>
+    <string name="rule_action_override_audio_stream">Überschreibe Audiostream</string>
+    <string name="rule_action_apply_word_swaps">Worttausch anwenden</string>
+    <string name="rule_action_replace_global_swaps">Globale Worttausch Einstellungen für diese Nachricht ausschalten</string>
+    <string name="rule_error_invalid_word_swaps">Falsche Worttausch Einstellung</string>
+    <string name="button_add_word_swap">Worttausch hinzufügen</string>
+    <string name="tidy_speech_separate_digits_threshold_description">Legt die Mindestanzahl aufeinanderfolgender Ziffern fest, die getrennt werden sollen.</string>
 </resources>
