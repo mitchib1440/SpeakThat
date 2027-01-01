@@ -114,7 +114,7 @@
     <string name="tts_app_intro">Selamat datang di SpeakThat!</string>
     <string name="tts_description">SpeakThat adalah Pembaca Notifikasi Android sumber terbuka yang mengumumkan notifikasi Anda dengan keras menggunakan text-to-speech. Sempurna untuk operasi bebas genggam, aksesibilitas, dan tetap terinformasi saat multitasking.</string>
     <string name="tts_features_intro">Fitur utama meliputi:</string>
-    <string name="tts_features">Pembacaan notifikasi secara real-time, pengaturan suara yang dapat disesuaikan, penyaringan notifikasi cerdas, kontrol khusus per aplikasi, perilaku yang sadar media, pelacakan riwayat notifikasi, Shake to Stop dan Wave to Stop, pemformatan ucapan kustom, dukungan mode gelap dan mode terang, aturan bersyarat untuk logika lanjutan dan jadwal, serta sepenuhnya bebas iklan dan berfungsi offline.</string>
+    <string name="tts_features">Pembacaan notifikasi real-time, pengaturan suara yang dapat disesuaikan, pemfilteran notifikasi cerdas, kontrol khusus per aplikasi, perilaku yang peka terhadap media, pelacakan riwayat notifikasi, Shake to Stop dan Wave to Stop, pemformatan ucapan kustom, aturan kondisional untuk logika dan jadwal tingkat lanjut, serta fungsionalitas offline sepenuhnya tanpa iklan.</string>
     <string name="tts_developer">Dikembangkan dengan penuh kasih oleh Mitchi, seorang pengembang solo dari Inggris dengan pengalaman lebih dari 12 tahun dalam menguji dan menggunakan pembaca notifikasi setiap hari. SpeakThat terinspirasi oleh Touchless Notifications, yang awalnya dikembangkan oleh DYNA Logix, dan bertujuan untuk meneruskan warisan pembaca notifikasi yang dapat dikustomisasi. Proyek ini dipercepat oleh pemrograman berbantuan Kecerdasan Buatan.</string>
     <string name="tts_license">SpeakThat adalah perangkat lunak gratis dan sumber terbuka, dirilis di bawah GNU GPL v3.0, lisensi copyleft yang memastikan versi yang dimodifikasi dan didistribusikan ulang tetap gratis dan dikaitkan dengan benar. Lisensi ini memungkinkan Anda mengunduh, memodifikasi, dan mendistribusikan ulang SpeakThat, asalkan versi yang didistribusikan ulang atau dimodifikasi tetap menggunakan lisensi yang sama dan mempertahankan pemberitahuan hak cipta asli. Anda dapat melihat teks lisensi lengkap dan kode sumber di GitHub. Kontribusi dan masukan sangat disambut! SpeakThat adalah karya yang dilindungi hak cipta tahun 2025 hingga 2026 milik Mitchell Bell. SPEAKTHAT adalah merek dagang terdaftar milik Mitchell Bell</string>
     <string name="tts_thank_you">Terima kasih telah menggunakan SpeakThat!</string>
@@ -170,13 +170,13 @@
     <string name="tts_template_new_update_from">Pembaruan baru dari {app}: {content}</string>
     <string name="tts_template_notification_from">Notifikasi dari {app}: {content}</string>
     <string name="tts_template_says">{app} mengatakan: {content}</string>
-    <string name="tts_template_private_notification">Anda menerima notifikasi pribadi dari {app}</string>
+    <string name="tts_template_private_notification">Anda menerima notifikasi dari {app}</string>
     <!-- TTS Context Templates - Complete sentences for different app contexts -->
     <!-- About Page TTS -->
     <string name="tts_about_intro">Selamat datang di SpeakThat!</string>
     <string name="tts_about_description">SpeakThat adalah Pembaca Notifikasi Android sumber terbuka yang mengumumkan notifikasi Anda dengan keras menggunakan text-to-speech. Sempurna untuk operasi bebas genggam, aksesibilitas, dan tetap terinformasi saat multitasking.</string>
     <string name="tts_about_features_intro">Fitur utama meliputi:</string>
-    <string name="tts_about_features">Pembacaan notifikasi secara real-time, pengaturan suara yang dapat disesuaikan, penyaringan notifikasi cerdas, kontrol khusus per aplikasi, perilaku yang sadar media, pelacakan riwayat notifikasi, Shake to Stop dan Wave to Stop, pemformatan ucapan kustom, dukungan mode gelap dan mode terang, aturan bersyarat untuk logika lanjutan dan jadwal, serta fungsi penuh bebas iklan dan offline.</string>
+    <string name="tts_about_features">Pembacaan notifikasi real-time, pengaturan suara yang dapat disesuaikan, pemfilteran notifikasi cerdas, kontrol khusus per aplikasi, perilaku yang peka terhadap media, pelacakan riwayat notifikasi, Shake to Stop dan Wave to Stop, pemformatan ucapan kustom, aturan kondisional untuk logika dan jadwal tingkat lanjut, serta fungsionalitas offline sepenuhnya tanpa iklan.</string>
     <string name="tts_about_developer">Dikembangkan dengan penuh kasih oleh Mitchi, seorang pengembang solo dari Inggris dengan pengalaman lebih dari 12 tahun dalam menguji dan menggunakan pembaca notifikasi setiap hari. SpeakThat terinspirasi oleh Touchless Notifications, yang awalnya dikembangkan oleh DYNA Logix, dan bertujuan untuk meneruskan warisan pembaca notifikasi yang dapat dikustomisasi. Proyek ini dipercepat oleh pemrograman berbantuan Kecerdasan Buatan.</string>
     <string name="tts_about_license">SpeakThat adalah perangkat lunak gratis dan sumber terbuka, dirilis di bawah GNU GPL v3.0, lisensi copyleft yang memastikan versi yang dimodifikasi dan didistribusikan ulang tetap gratis dan dikaitkan dengan benar. Lisensi ini memungkinkan Anda mengunduh, memodifikasi, dan mendistribusikan ulang SpeakThat, asalkan versi yang didistribusikan ulang atau dimodifikasi tetap menggunakan lisensi yang sama dan mempertahankan pemberitahuan hak cipta asli. Anda dapat melihat teks lisensi lengkap dan kode sumber di GitHub. Kontribusi dan masukan sangat disambut! SpeakThat adalah karya yang dilindungi hak cipta tahun 2025 hingga 2026 milik Mitchell Bell. SPEAKTHAT adalah merek dagang terdaftar milik Mitchell Bell</string>
     <string name="tts_about_thank_you">Terima kasih telah menggunakan SpeakThat!</string>
@@ -1171,8 +1171,8 @@
     <string name="voice_stream_volume">Volume Aliran</string>
     <string name="voice_stream_volume_description">Kontrol tingkat volume untuk aliran audio yang dipilih. Ini memengaruhi volume perangkat untuk jenis aliran ini.</string>
     <string name="voice_content_type">Jenis Konten</string>
-    <string name="voice_content_type_description">Memberi tahu sistem jenis audio ini. Ucapan direkomendasikan untuk notifikasi.</string>
-    <string name="voice_audio_recommendation">Direkomendasikan: Media + Ucapan</string>
+    <string name="voice_content_type_description">Memberi tahu sistem jenis audio ini. Musik direkomendasikan untuk notifikasi.</string>
+    <string name="voice_audio_recommendation">Direkomendasikan: Media + Musik</string>
     <string name="voice_speakerphone_option">Gunakan Speakerphone untuk Panggilan Suara</string>
     <string name="voice_speakerphone_description">Arahkan audio Panggilan Suara ke speaker alih-alih earpiece untuk volume lebih keras</string>
     <string name="voice_preview_actions">Pratinjau &amp; Tindakan</string>
@@ -2150,4 +2150,18 @@
     <string name="summary_settings_visual_mode_subtitle">Tampilkan kartu ringkasan di layar</string>
     <string name="summary_settings_audio_only_subtitle">Mode audio saja diaktifkan. Tidak diperlukan izin overlay.</string>
     <string name="tidy_speech_separate_digits_threshold_description">Atur jumlah minimum digit berurutan yang diperlukan agar pemisahan diterapkan.</string>
+    <string name="location_disclosure_title">Akses Data Lokasi</string>
+    <string name="location_disclosure_message">SpeakThat mengumpulkan data lokasi untuk mendeteksi jaringan WiFi yang sedang terhubung dengan perangkat Anda. Android menganggap nama jaringan WiFi sebagai data lokasi, sehingga SpeakThat memerlukan izin lokasi untuk membacanya.\n\nIni mencakup akses di latar belakang, bahkan saat aplikasi ditutup atau tidak digunakan, agar aturan berbasis WiFi Anda dapat berjalan secara otomatis.\n\nData ini hanya digunakan untuk memeriksa aturan kondisional WiFi Anda. Data diproses di perangkat Anda dan tidak pernah dibagikan, dijual, atau dikirim. SpeakThat tidak melacak pergerakan Anda maupun menyimpan riwayat lokasi.\n\nSetelah Anda mengetuk Lanjutkan, Android akan meminta Anda mengizinkan akses lokasi.</string>
+    <string name="behavior_smart_message_extraction_label">Ekstraksi pesan cerdas</string>
+    <string name="behavior_smart_message_extraction_desc">Mencegah pembacaan seluruh riwayat percakapan saat menerima pesan yang dikelompokkan.</string>
+    <string name="general_hide_filtered_notifications">Sembunyikan notifikasi yang difilter</string>
+    <string name="general_hide_filtered_notifications_description">Hanya tampilkan notifikasi yang dibacakan oleh SpeakThat, dan sembunyikan yang dilewati</string>
+    <string name="action_override_audio_stream_title">Timpa Aliran Audio</string>
+    <string name="rule_error_invalid_audio_stream">Pilihan aliran audio tidak valid</string>
+    <string name="rule_audio_stream_volume_note">Catatan: Ini akan menggunakan penggeser volume yang terkait dengan aliran yang dipilih.</string>
+    <string name="rule_action_override_audio_stream">Timpa aliran audio</string>
+    <string name="rule_action_apply_word_swaps">Terapkan pertukaran kata</string>
+    <string name="rule_action_replace_global_swaps">Nonaktifkan pertukaran kata global untuk notifikasi ini</string>
+    <string name="rule_error_invalid_word_swaps">Konfigurasi pertukaran kata tidak valid</string>
+    <string name="button_add_word_swap">Tambahkan Pertukaran Kata</string>
 </resources>
